@@ -24,9 +24,9 @@ h2{font-size:24px;margin:28px 0 8px}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 a{color:var(--copper-dk)}
 img{max-width:100%;height:auto}
-.mast{background:#fff;border-bottom:4px solid var(--copper);position:sticky;top:0;z-index:5}
-.mast .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
-.logo{height:36px;width:auto;display:block}
+.rr-mast{background:#fff;border-bottom:4px solid var(--copper);position:sticky;top:0;z-index:5}
+.rr-mast .rr-wrap{max-width:860px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.rr-logo{height:36px;width:auto;display:block}
 nav.menu{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav.menu a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;border-radius:8px;color:var(--slate);text-decoration:none;font:500 12px 'IBM Plex Mono',monospace;white-space:nowrap}
 nav.menu a:hover{background:var(--sky)}
@@ -49,20 +49,23 @@ ul.posts li{border-bottom:1px solid var(--rule);padding:14px 0}
 ul.posts li a{text-decoration:none;color:var(--slate);font-family:'Bricolage Grotesque',sans-serif;font-size:20px}
 ul.posts li span{display:block;font-size:12.5px;color:var(--zinc)}
 ul.posts li p{margin:6px 0 0;font-size:17px;color:var(--zinc)}
-.foot{background:#F1F4F7;color:#4A5A63;padding:24px 0;font:12.5px/1.7 'IBM Plex Mono',monospace;margin-top:30px}
-.foot a{color:#4A5A63}
+.rr-foot{background:#F1F4F7;color:#4A5A63;padding:24px 0;font:12.5px/1.7 'IBM Plex Mono',monospace;margin-top:30px}
+.rr-foot a{color:#4A5A63}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
-  <a href="/" aria-label="Real Roofers home"><img class="logo" src="/logo-light.png" alt="Real Roofers"></a>
+<header class="rr-mast"><div class="rr-wrap">
+  <a href="/" aria-label="Real Roofers home"><img class="rr-logo" src="/logo-light.png" alt="Real Roofers"></a>
   <nav class="menu" aria-label="Menu">
     <a href="/"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Home</a>
     <a href="/services"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Services</a>
     <a href="/projects"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11zM9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Projects</a>
+    <a href="/bids"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9zM6 5h3M15 5h3v16H6V5M9 11h6M9 15h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Bids</a>
     <a href="/blog/"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Blog</a>
+    <a href="/training"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Training</a>
+    <a href="/ask"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Ask</a>
+    <a href="/reviews"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9L9.5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Reviews</a>
     <a href="/about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>About</a>
-    <a href="/badge"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9L9.5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Badge</a>
     <a href="tel:+17329953914"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Call</a>
   </nav>
 </div></header>
@@ -79,10 +82,10 @@ My daughter now 22 years old has seen me in many different work modes. My daught
 <p>What she was really concerned with now is how I could , after a heart attack, financial difficulties , and divorce still act like a young man. She was confused how I felt no fear in competing in an industry like the news. She did not understand how I was willing to give 100% to something that she knew was a great idea but a major challenge. I answered her the best I could.</p>
 <p>I explained how I analyzed obstacles but never considered failure. I explained that just after college starting a roofing business was a great risk and that it was a failure at first but persistent hard work brought me to the top. My daughter has seen me fail several times but I only see success , I am a real roofer.</p>
 <p>We continued our ride after coffee and found ourselves in Church, Oddly enough we caught a sermon on the Bread of Life, loaves and fish, and what one man can accomplish. Now I am not a religious type, but darn those stories make some sense. It all makes sense. Roofing is yes a noble job, but if I could do more I should. If I see more then I should show others, and if I can take what I learned on the roof to other industries then i should do that too. Now is not the time to do what is simple. Now is the time to do as we do everyday because there is nothing that is more challenging than being a roofer. I don&#8217;t recommend holding back from trying new things but I do recommend always coming back to the roof, it is just a fantastic view.</p> Tagged with: <a href="/blog/tag/the-bread-of-life/">the bread of life</a>&nbsp;</div></article><p class="back mono"><a href="/blog/">&larr; All posts</a></p></main>
-<footer class="foot"><div class="wrap">
-  Real Roofers · Mark Nejmeh · <a href="tel:+17329953914">732-995-3914</a> · <a href="mailto:realroofers@gmail.com">realroofers@gmail.com</a><br>
-  <a href="/services">Services</a> · <a href="/blog/">Blog</a> · <a href="/about">About</a> · <a href="/badge">Training and the Real Roofer badge</a> · <a href="/privacy">Privacy</a><br>
-  Rebuilt November 2026 from the realroofers.com archive, 2012 to 2025.
+<footer class="rr-foot"><div class="wrap">
+  Real Roofers · Mark Nejmeh · Ocean &amp; Monmouth County, NJ · <a href="tel:+17329953914">732-995-3914</a> · <a href="mailto:realroofers@gmail.com">realroofers@gmail.com</a><br>
+  <a href="/services">Services</a> · <a href="/blog/">Blog</a> · <a href="/about">About</a> · <a href="/bids">Bids</a> · <a href="/training">Training</a> · <a href="/ask">Ask a roofer</a> · <a href="/reviews">Reviews</a> · <a href="/forsale">Name for sale</a> · <a href="/privacy">Privacy</a><br>
+  Roofing since 1978 · NJ Lic. #13VH01806200 · Always reachable at <a href="https://marknejmeh.com">MarkNejmeh.com</a><br>Rebuilt November 2026 from the realroofers.com archive, 2012 to 2025.
 </div></footer>
 <script src="/pulse.js" data-mode="dot" data-colour="#f2852c" defer></script>
 </body>
