@@ -1,7 +1,8 @@
-# Real Roofers
+# Real Roofers (realroofers.com)
+> Mark Nejmeh: roof repairs, new roofs, roof inspections, training roofers and the Real Roofer badge. Phone 732-995-3914.
 
-> Mark Nejmeh, roofer since 1978 (Ocean and Monmouth County, New Jersey). Forensic roof leak repair: finding where leaks actually start. Training the next generation of technology-driven roofing contractors and product developers. Ask a roofer a question on the site; apply to be a Real Roofer.
-
-- [Home](https://realroofers.com/)
-- Contact: 732-995-3914, realroofers@gmail.com
-- Always reachable: https://marknejmeh.com/
+- Home: https://realroofers.com/
+- Services: https://realroofers.com/services
+- Blog (2012-2016, 49 posts by Mark Nejmeh): https://realroofers.com/blog/
+- Training and the Real Roofer badge (apply, ask a question): https://realroofers.com/badge
+- About: https://realroofers.com/about

@@ -1,707 +1,125 @@
 <!DOCTYPE html>
-<!-- rr-1a 2026-10-27: brighter colors; Training, Apply to be a Real Roofer, Ask a roofer (leaddesk), RoofingContractor schema. Mark writes the content. -->
+<!-- BUILT 2026-11-12 · realroofers archive-1a: rebuilt from the realroofers.com archive (2012-2025), blog included. Mark: "use that site as the new realroofers.com including all the blogs". -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Real Roofers — Forensic roof leak repair, Ocean &amp; Monmouth County NJ</title>
-<meta name="description" content="Finding where roof leaks actually start. Roof leak repair and gutter cleaning in Ocean and Monmouth County, New Jersey. Roofing since 1978.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-
+<title>Real Roofers | Roof repairs and new roofs, Mark Nejmeh</title>
+<meta name="description" content="Don't just hire a licensed roofer. Hire a real roofer. Roof repairs, new roofs, inspections. Mark Nejmeh, 732-995-3914.">
 <link rel="canonical" href="https://realroofers.com/">
-<meta name="robots" content="index, follow">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Real Roofers — Forensic roof leak repair, Ocean &amp; Monmouth County NJ">
-<meta property="og:description" content="Finding where roof leaks actually start. Roofing since 1978.">
-<meta property="og:url" content="https://realroofers.com/">
-
+<meta property="og:title" content="Real Roofers | Roof repairs and new roofs, Mark Nejmeh">
+<meta property="og:description" content="Don't just hire a licensed roofer. Hire a real roofer. Roof repairs, new roofs, inspections. Mark Nejmeh, 732-995-3914.">
+<meta property="og:image" content="https://realroofers.com/logo-light-big.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --slate:#1D2A31;        /* wet slate — the roof itself */
-  --slate-deep:#141E24;
-  --zinc:#7E8D96;         /* weathered flashing */
-  --chalk:#E9EAE6;        /* limewashed board */
-  --paper:#FFFFFF;  --sky:#EAF5FF; --copper:#E07B24; --copper-dk:#B85F12;
-  --patina:#1F7A5C;
-  --patina-lit:#1F7A5C;
-  --rule:rgba(29,42,49,0.14);
-}
-
+:root{--slate:#1D2A31;--zinc:#5E6E77;--paper:#fff;--sky:#EAF5FF;--copper:#E07B24;--copper-dk:#B85F12;--rule:rgba(29,42,49,.14)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0; background:var(--paper); color:var(--slate);
-  font-family:'Newsreader',Georgia,serif; font-size:19px; line-height:1.62;
-  font-optical-sizing:auto;
-}
-h1,h2,h3,.mono{font-family:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif}
+body{margin:0;background:var(--paper);color:var(--slate);font:19px/1.62 'Newsreader',Georgia,serif}
+h1,h2,h3{font-family:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;line-height:1.15}
+h1{font-size:clamp(30px,5vw,44px);margin:6px 0 14px}
+h2{font-size:24px;margin:28px 0 8px}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
-.wrap{width:100%; max-width:820px; margin:0 auto; padding:0 22px}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--patina); outline-offset:3px}
-
-/* ---------- masthead ---------- */
-.mast{background:#fff; color:var(--slate); padding:14px 0; border-bottom:4px solid var(--copper)}
-.mast-in{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
-.mark{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:20px;
-  letter-spacing:-0.02em; text-transform:uppercase; text-decoration:none; line-height:1}
-.mark span{color:var(--patina-lit)}
-.mark{display:inline-block; line-height:0}
-.logo{height:38px; width:auto; display:block}
-@media (max-width:520px){.logo{height:31px}}
-.mast-tel{font-family:'IBM Plex Mono',monospace; font-size:17px; font-weight:500;
-  letter-spacing:0.01em; text-decoration:none;
-  border-bottom:2px solid var(--copper); padding-bottom:2px}
-
-/* ---------- hero ---------- */
-.hero{background:linear-gradient(180deg,var(--sky),#fff); color:var(--slate); padding:44px 0 54px}
-.hero-grid{display:grid; grid-template-columns:180px 1fr 210px; gap:34px; align-items:start}
-@media (max-width:960px){
-  .hero-grid{grid-template-columns:170px 1fr; gap:30px}
-  .hero-grid .col-right{grid-column:1 / -1}
-}
-@media (max-width:620px){
-  .hero-grid{grid-template-columns:1fr; gap:28px}
-}
-
-/* left column */
-.mugshot{width:100%; aspect-ratio:4/5; object-fit:cover; display:block;
-  border-radius:10px; margin-bottom:16px; box-shadow:0 6px 18px rgba(0,0,0,.15)}
-.since-line{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:18px;
-  letter-spacing:-0.02em; line-height:1.2; margin:0 0 4px}
-.since-sub{font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.12em;
-  text-transform:uppercase; color:var(--patina-lit); margin:0 0 22px}
-.chill{font-family:'Newsreader',Georgia,serif; font-size:16px; line-height:1.45;
-  color:#3B4A54; margin:0 0 20px}
-.co-label{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em;
-  text-transform:uppercase; color:var(--zinc); margin:0 0 10px;
-  padding-top:16px; border-top:1px solid var(--rule)}
-.co-list{list-style:none; margin:0; padding:0}
-.co-list li{font-size:15.5px; line-height:1.4; color:#3B4A54; padding:5px 0}
-
-/* right column */
-.respect{font-size:clamp(17px,2.2vw,19px); line-height:1.5; color:var(--patina-lit);
-  margin:20px 0 0; max-width:46ch; padding-top:18px; border-top:1px solid var(--rule)}
-.works-label{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.16em;
-  text-transform:uppercase; color:var(--patina-lit); margin:0 0 12px}
-.works{list-style:none; margin:0; padding:0}
-.works li{font-size:15px; line-height:1.35; padding:7px 0;
-  border-bottom:1px solid var(--rule); color:#3B4A54}
-.works li:first-child{border-top:1px solid var(--rule)}
-@media (max-width:960px){
-  .works{columns:2; column-gap:26px}
-  .works li{break-inside:avoid}
-}
-@media (max-width:460px){ .works{columns:1} }
-.eyebrow{font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.18em;
-  text-transform:uppercase; color:var(--patina-lit); margin:0 0 20px}
-.hero h1{
-  font-size:clamp(26px,3.1vw,42px); font-weight:800; letter-spacing:-0.025em;
-  line-height:1.12; margin:0 0 22px; max-width:26ch;
-}
-@media (max-width:960px){ .hero h1{font-size:clamp(28px,5vw,40px)} }
-@media (max-width:620px){ .hero h1{font-size:clamp(27px,7vw,36px); max-width:20ch} }
-.hero h1 em{font-style:normal; color:var(--copper-dk)}
-.hero p{font-size:clamp(17px,2.3vw,20px); line-height:1.55; margin:0 0 16px; max-width:50ch;
-  color:#2E3C45}
-.hero p:last-child{margin-bottom:0}
-
-/* ---------- the water path (signature) ---------- */
-.path{background:var(--sky); padding:8px 0 46px}
-.path-fig{margin:0; padding:0}
-.path-fig svg{width:100%; height:auto; display:block}
-.path figcaption{font-family:'Newsreader',Georgia,serif; font-size:18px; line-height:1.55;
-  color:#2E3C45; margin-top:22px; max-width:62ch}
-
-.trace{
-  stroke-dasharray:5 5; animation:flow 2.6s linear infinite;
-}
-@keyframes flow{to{stroke-dashoffset:-40}}
-@media (prefers-reduced-motion:reduce){ .trace{animation:none} }
-
-/* ---------- sections ---------- */
-.band{padding:58px 0}
-.band + .band{border-top:1px solid var(--rule)}
-.band h2{font-size:clamp(25px,4.2vw,34px); font-weight:800; letter-spacing:-0.02em;
-  line-height:1.12; margin:0 0 20px; max-width:20ch}
-.band p{margin:0 0 18px; max-width:62ch}
-.band p:last-child{margin-bottom:0}
-
-/* ---------- do / don't ---------- */
-.split{border:1px solid var(--rule);
-  border-radius:3px; overflow:hidden}
-@media (max-width:660px){ .split{grid-template-columns:1fr} }
-.col{padding:28px 26px}
-.col + .col{border-left:1px solid var(--rule)}
-@media (max-width:660px){ .col + .col{border-left:0; border-top:1px solid var(--rule)} }
-.col.no{background:#EFEFEC}
-.col h3{font-size:13px; font-weight:800; letter-spacing:0.14em; text-transform:uppercase;
-  margin:0 0 16px}
-.col.yes h3{color:var(--patina)}
-.col.no h3{color:var(--zinc)}
-.col ul{list-style:none; margin:0; padding:0}
-.col li{padding:9px 0; border-bottom:1px solid var(--rule); font-size:17.5px; line-height:1.45}
-.col li:last-child{border-bottom:0}
-.col.no li{color:#6C7A82}
-
-/* ---------- since ---------- */
-.since{background:var(--chalk)}
-.year{font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
-  font-size:clamp(64px,15vw,132px); line-height:0.86; letter-spacing:-0.045em;
-  margin:0 0 6px; color:var(--slate)}
-.year-note{font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em;
-  text-transform:uppercase; color:var(--zinc); margin:0 0 30px}
-
-
-
-/* ---------- the name ---------- */
-.name-band{background:var(--patina); color:#0E211B; padding:56px 0 58px}
-.name-band h2{color:#0E211B; max-width:22ch}
-.name-band p{color:#123027; max-width:60ch}
-.name-band .eyebrow{color:#0E211B; opacity:0.72}
-.domain{font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
-  font-size:clamp(30px,6.2vw,52px); letter-spacing:-0.035em; line-height:1;
-  margin:0 0 26px; color:#0B1A15}
-.why{list-style:none; margin:0 0 26px; padding:0; max-width:60ch}
-.why li{padding:10px 0; border-top:1px solid rgba(14,33,27,0.22); font-size:17px; line-height:1.5}
-.why li:last-child{border-bottom:1px solid rgba(14,33,27,0.22)}
-.offer{display:inline-block; background:#0E211B; color:var(--chalk); text-decoration:none;
-  font-family:'Bricolage Grotesque',sans-serif; font-weight:600; font-size:17px;
-  padding:14px 26px; border-radius:2px}
-.offer:hover{background:#123027}
-.fineprint{font-family:'IBM Plex Mono',monospace; font-size:12.5px; line-height:1.7;
-  color:#173B31; margin-top:22px; max-width:58ch}
-
-
-/* ---------- contact ---------- */
-.reach{display:flex; flex-wrap:wrap; gap:12px; margin:0 0 22px}
-.reach a{display:inline-block; text-decoration:none; border-radius:2px;
-  font-family:'Bricolage Grotesque',sans-serif; font-weight:600; font-size:17px;
-  padding:15px 26px; line-height:1.2}
-.reach a.text{background:var(--copper); color:#fff}
-.reach a.text:hover{background:var(--copper-dk)}
-.reach a.ring{background:var(--slate); color:var(--chalk)}
-.reach a.ring:hover{background:#2A3A43}
-.reach a.mail{background:transparent; color:var(--slate); border:1px solid var(--rule)}
-.reach a.mail:hover{border-color:var(--slate)}
-.sayline{font-family:'IBM Plex Mono',monospace; font-size:13px; line-height:1.75;
-  color:var(--zinc); margin:0 0 20px}
-
-/* ---------- forms (unused) ---------- */
-.form{max-width:56ch}
-.field{margin:0 0 16px}
-.field label{display:block; font-family:'IBM Plex Mono',monospace; font-size:12px;
-  letter-spacing:0.1em; text-transform:uppercase; color:var(--zinc); margin:0 0 6px}
-.field input[type=text], .field input[type=tel], .field input[type=email], .field textarea{
-  width:100%; padding:12px 13px; font-family:'Newsreader',Georgia,serif; font-size:17px;
-  color:var(--slate); background:#fff; border:1px solid var(--rule); border-radius:2px}
-.field textarea{min-height:120px; resize:vertical; line-height:1.5}
-.field input:focus, .field textarea:focus{outline:3px solid var(--patina); outline-offset:1px}
-.check{display:flex; align-items:flex-start; gap:11px; margin:0 0 20px;
-  padding:14px 15px; border:1px solid var(--rule); border-radius:2px; background:#fff}
-.check input{width:20px; height:20px; margin:1px 0 0; flex:0 0 auto; accent-color:var(--patina)}
-.check span{font-size:17px; line-height:1.45}
-.hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
-.submit{background:var(--slate); color:var(--chalk); border:0; cursor:pointer;
-  font-family:'Bricolage Grotesque',sans-serif; font-weight:600; font-size:17px;
-  padding:14px 28px; border-radius:2px}
-.submit:hover{background:#2A3A43}
-.submit[disabled]{opacity:0.55; cursor:default}
-.formnote{font-family:'IBM Plex Mono',monospace; font-size:13px; line-height:1.6;
-  margin:14px 0 0; min-height:1.2em}
-.formnote.ok{color:var(--patina)}
-.formnote.bad{color:#A6412F}
-
-/* ---------- reviews ---------- */
-.rev{border-left:3px solid var(--patina); padding:4px 0 4px 20px; margin:0 0 26px; max-width:60ch}
-.rev p{font-size:18px; line-height:1.55; margin:0 0 8px}
-.rev cite{font-family:'IBM Plex Mono',monospace; font-size:12.5px; font-style:normal;
-  letter-spacing:0.06em; color:var(--zinc)}
-/* ---------- review form ---------- */
-.rform{max-width:56ch;margin:6px 0 0}
-.rf{margin:0 0 14px}
-.rf label{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;
-  letter-spacing:.1em;text-transform:uppercase;color:var(--zinc);margin:0 0 5px}
-.rf input[type=text],.rf textarea{width:100%;padding:11px 12px;
-  font-family:'Newsreader',Georgia,serif;font-size:17px;color:var(--slate);
-  background:#fff;border:1px solid var(--rule);border-radius:2px}
-.rf textarea{min-height:110px;resize:vertical;line-height:1.5}
-.rf input:focus,.rf textarea:focus{outline:3px solid var(--patina);outline-offset:1px}
-.rf2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:560px){.rf2{grid-template-columns:1fr}}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.rsend{background:var(--slate);color:var(--chalk);border:0;cursor:pointer;
-  font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:17px;
-  padding:14px 28px;border-radius:2px}
-.rsend:hover{background:#2A3A43}
-.rsend[disabled]{opacity:.55;cursor:default}
-.rnote{font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.6;
-  margin:13px 0 0;min-height:1.2em}
-.rnote.ok{color:var(--patina)} .rnote.bad{color:#A6412F}
-
-.rev .reply{margin:14px 0 0; padding:12px 0 2px 16px; border-left:2px solid var(--rule)}
-.rev .reply p{font-size:16.5px; line-height:1.5; color:#4A5A63; margin:0 0 6px}
-.rev .reply cite{color:var(--patina)}
-.revbtn{display:inline-block; background:var(--slate); color:var(--chalk); text-decoration:none;
-  font-family:'Bricolage Grotesque',sans-serif; font-weight:600; font-size:16px;
-  padding:13px 24px; border-radius:2px}
-.revbtn:hover{background:#2A3A43}
-
-/* ---------- call ---------- */
-.call{background:var(--copper); color:#fff; padding:56px 0 60px}
-.call h2{color:#fff}
-.tel{display:inline-block; font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
-  font-size:clamp(31px,6.6vw,50px); letter-spacing:-0.03em; color:#fff;
-  text-decoration:none; line-height:1.1; margin:6px 0 18px}
-.tel:hover{color:#FFE8D2}
-.call p{color:#FFF4EA; max-width:52ch}
-.call a.mailto{color:#fff}
-
-.callmail{font-family:'IBM Plex Mono',monospace; font-size:16px; margin:0 0 18px}
-.callmail a{color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.6); padding-bottom:2px}
-.truckband{padding:0; border-top:1px solid var(--rule)}
-.truckband img{width:100%; height:auto; display:block}
-.truckcap{font-family:'IBM Plex Mono',monospace; font-size:12.5px; letter-spacing:.04em;
-  color:var(--zinc); padding:12px 0 0; margin:0}
-
-.foot{background:#F1F4F7; color:#4A5A63; padding:26px 0;
-  font-family:'IBM Plex Mono',monospace; font-size:12.5px; line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+a{color:var(--copper-dk)}
+img{max-width:100%;height:auto}
+.mast{background:#fff;border-bottom:4px solid var(--copper);position:sticky;top:0;z-index:5}
+.mast .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.logo{height:36px;width:auto;display:block}
+nav.menu{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.menu a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;border-radius:8px;color:var(--slate);text-decoration:none;font:500 12px 'IBM Plex Mono',monospace;white-space:nowrap}
+nav.menu a:hover{background:var(--sky)}
+nav.menu svg{width:22px;height:22px;color:var(--copper)}
+@media (max-width:700px){nav.menu{margin-left:0;width:100%}}
+.page{padding:22px 18px 48px}
+.crumb,.meta,.back{font-size:13px;color:var(--zinc)}
+.crumb a,.back a{color:var(--zinc)}
+.prose p{margin:0 0 14px}
+.prose img{display:block;margin:14px 0;border-radius:6px}
+.lede{font-size:21px;color:var(--zinc)}
+.note{font-size:13px;color:var(--zinc);border-left:3px solid var(--copper);padding-left:10px;margin-top:22px}
+.btn{display:inline-block;background:var(--copper);color:#fff;text-decoration:none;font:600 16px 'Bricolage Grotesque',sans-serif;padding:12px 20px;border-radius:999px}
+.cta{margin-top:26px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.tile{display:block;background:var(--sky);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--slate);font:600 16px 'Bricolage Grotesque',sans-serif}
+.tile:hover{border-color:var(--copper)}
+ul.posts{list-style:none;padding:0;margin:18px 0}
+ul.posts li{border-bottom:1px solid var(--rule);padding:14px 0}
+ul.posts li a{text-decoration:none;color:var(--slate);font-family:'Bricolage Grotesque',sans-serif;font-size:20px}
+ul.posts li span{display:block;font-size:12.5px;color:var(--zinc)}
+ul.posts li p{margin:6px 0 0;font-size:17px;color:var(--zinc)}
+.foot{background:#F1F4F7;color:#4A5A63;padding:24px 0;font:12.5px/1.7 'IBM Plex Mono',monospace;margin-top:30px}
 .foot a{color:#4A5A63}
-/* rr-1g (Mark 10/27: "logo bigger all the way across the top, number and email below") */
-.mast .mast-in{flex-direction:column; align-items:center; gap:14px; max-width:1100px}
-.mast .mark{display:block; width:100%; line-height:0}
-.mast .big-logo{width:100%; height:auto; max-width:1100px; display:block; margin:0 auto}
-.mast-contact{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; width:100%}
-.mast-big{display:inline-block; text-decoration:none; font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
-  border-radius:12px; padding:12px 22px; line-height:1.1; text-align:center}
-@media (max-width:620px){.mast-big{flex:1 1 100%}}
-.tel-big{background:var(--copper); color:#fff; font-size:clamp(26px,4vw,40px)}
-.tel-big:hover{background:var(--copper-dk)}
-.mail-big{background:#fff; color:var(--slate); border:2px solid var(--copper); font-size:clamp(20px,3vw,30px)}
-.mail-big:hover{background:#FFF6EE}
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"RoofingContractor","name":"Real Roofers","url":"https://realroofers.com/","telephone":"+1-732-995-3914","email":"realroofers@gmail.com","founder":{"@type":"Person","name":"Mark Nejmeh"},"foundingDate":"1978","areaServed":[{"@type":"AdministrativeArea","name":"Ocean County, New Jersey"},{"@type":"AdministrativeArea","name":"Monmouth County, New Jersey"}],"description":"Forensic roof leak repair: finding where roof leaks actually start. Roofing since 1978. Training the next generation of roofers and contractors.","knowsAbout":["roof leak repair","chimney flashing","flat roof repair","TPO","EPDM","PVC","modified bitumen","metal roofing","shingle roofing","skylights","roof inspection"]},
- {"@type":"Person","name":"Mark Nejmeh","jobTitle":"Roofer since 1978","url":"https://marknejmeh.com/"}]}
-</script>
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script src="/pulse.js" data-mode="dot" data-colour="#f2852c" defer></script>
 </head>
 <body>
-
-<header class="mast">
-  <div class="wrap mast-in">
-    <a class="mark" href="/"><img src="/logo-light-big.png" alt="Real Roofers" class="logo big-logo" width="1113" height="360"></a>
-    <span class="mast-contact"><a class="mast-big tel-big" href="tel:+17329953914">📞 732-995-3914</a>
-    <a class="mast-big mail-big" href="mailto:realroofers@gmail.com">✉️ realroofers@gmail.com</a></span>
-  </div>
-</header>
-
-<!-- rr-1h (Mark 10/27: "make sure its clear the name is indeed for sale") -->
-<a href="#forsale" style="display:block;text-decoration:none;background:#0E211B;color:#fff;text-align:center;padding:12px 16px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(18px,2.6vw,24px)">💲 The name RealRoofers.com is for sale &mdash; <span style="color:#FFB36B;text-decoration:underline">make an offer</span></a>
-<section class="hero">
-  <div class="wrap hero-grid">
-
-    <div class="col-left">
-      <img class="mugshot" src="/mark.jpg" alt="Mark Nejmeh" onerror="this.style.display='none'">
-      <p class="since-line">Mark Nejmeh</p>
-      <p class="since-sub">Roofer since 1978</p>
-      <p class="chill">Chilling, ready to fix your roof.</p>
-    </div>
-
-    <div class="col-center">
-      <p class="eyebrow">Serving Ocean &amp; Monmouth County, New Jersey</p>
-      <h1>I find leaks forensically. Patterns lead me to the problem. I understand roofs and where mistakes might have been made.</h1>
-      <p>If a mistake was made during installation it usually will not leak for about 3&ndash;5 years, then suddenly the issues will start. It might be a misplaced nail or some damage from wind. It is rarely the materials &mdash; they can last 50 years.</p>
-      <p>I will not say anything bad about another roofer. Not everyone has the same training and they only know what their boss taught them. Most roofers did their best. I am repairing their work with honor. Let me help you &mdash; there is probably no need to replace the roof.</p>
-    <p class="respect">I respect any and every man on the roof. I am here to protect their efforts. No roof deserves an early death &mdash; not after the effort that has been put into it.</p>
-    </div>
-
-    <div class="col-right">
-      <p class="works-label">What I work on</p>
-      <ul class="works">
-        <li>Metal roofing</li>
-        <li>Shingle</li>
-        <li>Built-up roofing</li>
-        <li>TPO</li>
-        <li>EPDM</li>
-        <li>PVC</li>
-        <li>SBS modified</li>
-        <li>APP modified</li>
-        <li>Chimney flashings</li>
-        <li>Masonry waterproofing</li>
-        <li>Caulking</li>
-        <li>Skylights</li>
-        <li>Venting</li>
-        <li>Roof inspections &mdash; during installation, and after</li>
-      </ul>
-    </div>
-
-  </div>
+<header class="mast"><div class="wrap">
+  <a href="/" aria-label="Real Roofers home"><img class="logo" src="/logo-light.png" alt="Real Roofers"></a>
+  <nav class="menu" aria-label="Menu">
+    <a href="/"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Home</a>
+    <a href="/services"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Services</a>
+    <a href="/projects"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11zM9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Projects</a>
+    <a href="/blog/"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Blog</a>
+    <a href="/about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>About</a>
+    <a href="/badge"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9L9.5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Badge</a>
+    <a href="tel:+17329953914"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Call</a>
+  </nav>
+</div></header>
+<main>
+<section style="background:var(--sky);border-bottom:1px solid var(--rule)"><div class="wrap" style="padding:34px 18px 30px">
+  <p class="mono" style="margin:0;color:var(--copper-dk);font-size:13px;letter-spacing:.08em;text-transform:uppercase">Roof repairs · New roofs · Inspections</p>
+  <h1>Don't just hire a licensed roofer. Hire a Real Roofer.</h1>
+  <p class="lede" style="margin:0 0 18px">We can fix all your roofing problems. Residential and commercial roofs, repairs, new roofs, drainage, waterproofing, skylights.</p>
+  <a class="btn" href="tel:+17329953914">Call Mark · 732-995-3914</a>
+</div></section>
+<section class="wrap page">
+  <div class="prose"><h2>Welcome</h2>
+<p>We service Residential and commercial roofs. Skylights installed and repaired.</p>
+<p>We stop Leaks.</p>
+<p>Over 30 years experience. Clean courteous, kind and fast.</p>
+<p>It takes the experience to know how to save you from spending a small fortune on re-roofing or replacing the roof on your property. Knowledgeable experience is what Mark offers you. Let Mark come out and solve your leak problem or suggest a maintenance approach to preventing leaks or roof failure.</p>
+<p>Don't let the weather elements take the money out of your pocket. Because Mark has been involved with roofing and waterproofing his entire adult life he has the solution that saves you money.</p>
+<p>On a repair by repair basis we will guarantee repair work, However, leaks do travel and often it may originate from a different area or a separate section of the roof. An aging roof and its components may falter and develop a new problem creating a leak. That's why you need a real roofer. Mark is a real roofer.</p>
+<p>Call Mark at any time and schedule a visit to your property, or request an estimate by filling the form out below.</p>
+<br>
+<br>
+<br>
+<img src="/img/archive/face.jpg" alt="Mark Nejmeh. RealRoofers President" loading="lazy">
+<br>
+<h4></div>
+  <h2>What we do</h2>
+  <div class="tiles"><a class="tile" href="/roofrepair">Roof repairs, guaranteed</a>
+<a class="tile" href="/repairs">Roof repairs</a>
+<a class="tile" href="/residential">Residential roofing</a>
+<a class="tile" href="/newroofs">New roofs</a>
+<a class="tile" href="/reroof">Re-roofing</a>
+<a class="tile" href="/shingles">Shingle roofs</a>
+<a class="tile" href="/smallflatroofs">Small flat roofs</a>
+<a class="tile" href="/lateandtile">Slate and tile</a>
+<a class="tile" href="/copperandmetalroofs">Copper and metal roofs</a>
+<a class="tile" href="/veluxandcustomskylights">Velux and custom skylights</a>
+<a class="tile" href="/deckandandterracewaterproofing">Deck and terrace waterproofing</a>
+<a class="tile" href="/commercialroofing">Commercial roofing systems</a>
+<a class="tile" href="/commercialroofrepair">Commercial roof repair</a>
+<a class="tile" href="/roofinspection">Roof inspections</a>
+<a class="tile" href="/thebluebook">The Blue Book</a>
+<a class="tile" href="/projects">Projects</a>
+<a class="tile" href="/portfolio">Portfolio</a>
+<a class="tile" href="/prices">Prices (from the 2019 site)</a></div>
+  <h2>From the blog</h2>
+  <ul class="prose"><li><a href="/blog/worship_work_green_roofing_1/">Worship Work ? Green Roof $1</a></li><li><a href="/blog/observation-roof-consultants-insitute/">Observation from the Roof Consultants Institute convention</a></li><li><a href="/blog/roof-consultants-job-help-wanted-rro-roofers/">Roof Consultants job help wanted RRO &quot;roofers&quot;</a></li><li><a href="/blog/roofing-roof-consultants-convention/">Roofing from the Roof Consultants Convention</a></li><li><a href="/blog/women-roofing/">Women in Roofing</a></li><li><a href="/blog/roofingexpo-roofing-observations-show/">@roofingexpo roofing observations from the show</a></li></ul>
+  <p><a href="/blog/">All posts &rarr;</a></p>
+  <h2>Training and the Real Roofer badge</h2>
+  <p>Mark trains roofers in bidding, management and ethics, and meets every Real Roofer in person before the badge. <a href="/badge">Apply, ask a question, or read about the training &rarr;</a></p>
 </section>
+</main>
 
-<section class="band">
-  <div class="wrap">
-    <h2>Ask me for an estimate</h2>
-    <p style="margin-bottom:20px">Text or call me. Name, address, email &mdash; send a picture if you have one.</p>
-    <div class="reach">
-      <a class="text" href="sms:+17329953914">Text 732-995-3914</a>
-      <a class="ring" href="tel:+17329953914">Call 732-995-3914</a>
-      <a class="mail" href="mailto:realroofers@gmail.com?subject=Estimate%20request">realroofers@gmail.com</a>
-    </div>
-  </div>
-</section>
-
-<!-- Added 2026-10-27 · rr-1a: Mark's own words (chat 10/27), lightly cleaned for spelling only. Mark reviews before push. -->
-<nav class="band" aria-label="Sections" style="padding:22px 0;background:var(--sky)">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px">
-    <a href="#bids" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">📋 Jobs to bid &amp; results</a>
-    <a href="#train" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">🎓 Training</a>
-    <a href="#apply" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">🏅 Apply to be a Real Roofer</a>
-    <a href="#ask" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">❓ Ask a roofer</a>
-    <a href="#forsale" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">💲 Name for sale</a>
-    <a href="#reviews" style="text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600">⭐ Reviews</a>
-  </div>
-</nav>
-
-<!-- rr-2a (Mark 10/27: "list all roofing jobs up to bid", "nationwide divided by state", "we want results and jobs to bid").
-     Data: bidwire worker - open federal roofing bids (SAM.gov) and awards (FPDS), NAICS 238160. Government records only. -->
-<section class="band" id="bids" style="background:#F7FBFF">
-  <div class="wrap" style="max-width:1100px">
-    <h2>📋 Roofing jobs to bid &amp; 🏆 who won</h2>
-    <p>Federal roofing work across the country, straight from the government&rsquo;s own records, updated every day. Pick a state.</p>
-    <p><label for="bstate" style="font-weight:700">State </label><select id="bstate" style="font-size:18px;padding:8px 10px;border-radius:8px;border:1px solid var(--rule)"><option value="">All states</option></select></p>
-    <h3 style="font-size:22px;margin:22px 0 8px">📋 Open for bids</h3>
-    <div id="bidsbox" style="overflow-x:auto"><p class="sayline">Loading&hellip;</p></div>
-    <h3 style="font-size:22px;margin:26px 0 8px">🏆 Recent results: contracts awarded</h3>
-    <div id="awardsbox" style="overflow-x:auto"><p class="sayline">Loading&hellip;</p></div>
-    <p class="sayline" style="margin-top:12px">Sources: SAM.gov contract opportunities and the Federal Procurement Data System (FPDS), roofing contractors (NAICS 238160). Always read the official notice before bidding.</p>
-  </div>
-</section>
-<style>
-.btab{border-collapse:collapse;width:100%;font-size:15.5px;background:#fff}
-.btab th,.btab td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
-.btab th{background:var(--sky);font-family:'Bricolage Grotesque',sans-serif}
-.btab td.n{text-align:right;white-space:nowrap}
-.btab a{color:var(--copper-dk);font-weight:600}
-</style>
-<script>
-(function(){var API='https://bidwire.realroofers.workers.dev',sel=document.getElementById('bstate'),
- e=function(s){var d=document.createElement('div');d.textContent=s==null?'':String(s);return d.innerHTML},
- money=function(n){return n?'$'+Math.round(n).toLocaleString('en-US'):''};
- function load(){var s=sel.value,q=s?'?state='+s:'';
-  fetch(API+'/bids'+q).then(function(r){return r.json()}).then(function(j){var b=document.getElementById('bidsbox');
-   if(!j.ok||!j.bids.length){b.innerHTML='<p class="sayline">No open federal roofing bids listed'+(s?' in '+e(s):'')+' right now. New notices are added every day.</p>';return}
-   b.innerHTML='<table class="btab"><tr><th>State</th><th>Job</th><th>Agency</th><th>Place</th><th>Bids due</th><th>Set-aside</th></tr>'+j.bids.map(function(x){
-    return '<tr><td>'+(x.state?e(x.state):'<small>see notice</small>')+'</td><td><a href="'+e(x.link)+'" target="_blank" rel="noopener">'+e(x.title)+'</a></td><td>'+e((x.agency||'').split('.').pop())+'</td><td>'+(x.city?e(x.city):'<small>see notice</small>')+'</td><td>'+e(x.due||'see notice')+'</td><td>'+e(x.set_aside)+'</td></tr>'}).join('')+'</table>'}).catch(function(){});
-  fetch(API+'/awards'+q).then(function(r){return r.json()}).then(function(j){var b=document.getElementById('awardsbox');
-   if(!j.ok||!j.awards.length){b.innerHTML='<p class="sayline">No awards listed'+(s?' in '+e(s):'')+' yet.</p>';return}
-   b.innerHTML='<table class="btab"><tr><th>State</th><th>Date</th><th>Job</th><th>Won by</th><th>Amount</th><th>Agency</th></tr>'+j.awards.map(function(x){
-    return '<tr><td>'+e(x.state)+'</td><td>'+e(x.action_date)+'</td><td><a href="'+e(x.link)+'" target="_blank" rel="noopener">'+e(x.description||'(no description)')+'</a>'+(x.city?' <small>('+e(x.city)+')</small>':'')+'</td><td>'+e(x.recipient)+'</td><td class="n">'+money(x.amount)+'</td><td>'+e(x.agency)+'</td></tr>'}).join('')+'</table>'}).catch(function(){})}
- fetch(API+'/states').then(function(r){return r.json()}).then(function(j){var m={};(j.open_bids||[]).concat(j.awards_120_days||[]).forEach(function(x){if(x.state)m[x.state]=1});
-  Object.keys(m).sort().forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;sel.appendChild(o)})}).catch(function(){});
- sel.addEventListener('change',load);load()})();
-</script>
-
-<section class="band" id="train">
-  <div class="wrap">
-    <h2>🎓 Training the next generation</h2>
-    <p>Expert roofer and experienced business person: state and federal work, private industrial roofing and housing.</p>
-    <p>My focus is to train the next generation of technology-driven contractors and product developers, to change the industry, and to make sure roofing remains a wealth-distribution segment of the economy.</p>
-    <p><b>I teach bidding, management and ethics.</b> I still do repairs personally, train roofers and inspect projects.</p>
-    <p>🏫 <a href="https://jobcreation.us/rooferschool.html" style="color:var(--copper-dk);font-weight:600">RooferSchool</a> classes, run by the Foundation for Job Creation, are posted as events, like a hike on the calendar: pick a date and show up.</p>
-    <p class="sayline">&mdash; Mark Nejmeh</p>
-  </div>
-</section>
-
-<section class="band" id="apply" style="background:#FFF6EE">
-  <div class="wrap">
-    <h2>🏅 Apply to be a Real Roofer</h2>
-    <p>Being a Real Roofer is not given out to anyone. It takes a commitment to the workers, the trade, and the bright and important operation of shelter.</p>
-    <p>It goes to roofers, not office jockeys. I want to see your path from helper to today, and I meet every Real Roofer in person before the badge is given.</p>
-    <form id="af" class="form" novalidate>
-      <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-      <div class="field"><label for="a-name">Your name</label><input type="text" id="a-name" name="name" required maxlength="100" autocomplete="name"></div>
-      <div class="field"><label for="a-co">Company</label><input type="text" id="a-co" name="company" maxlength="150" autocomplete="organization"></div>
-      <div class="field"><label for="a-place">Town and state</label><input type="text" id="a-place" name="place" maxlength="100"></div>
-      <div class="field"><label for="a-years">Years on the roof</label><input type="text" id="a-years" name="years" maxlength="20"></div>
-      <div class="field"><label for="a-lic">License number (if your state has one)</label><input type="text" id="a-lic" name="license" maxlength="60"></div>
-      <div class="field"><label for="a-work">What kind of roofing you do</label><input type="text" id="a-work" name="work" maxlength="400" placeholder="Shingle, TPO, metal, commercial..."></div>
-      <div class="field"><label for="a-path">Your path on the roof, from helper to today</label><textarea id="a-path" name="path" maxlength="3000" placeholder="Helper 2008 (who you worked for), roofer 2011, foreman 2015, own company 2019..."></textarea></div>
-      <div class="field"><label for="a-why">Why you want to be a Real Roofer</label><textarea id="a-why" name="why" maxlength="3000" required></textarea></div>
-      <div class="field"><label for="a-email">Email</label><input type="email" id="a-email" name="email" required maxlength="120" autocomplete="email"></div>
-      <div class="field"><label for="a-phone">Phone</label><input type="tel" id="a-phone" name="phone" maxlength="40" autocomplete="tel"></div>
-      <div class="field"><label for="a-web">Website</label><input type="text" id="a-web" name="web" maxlength="200"></div>
-      <button class="submit" type="submit">Apply &rarr;</button>
-      <p class="formnote" id="anote" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
-
-<section class="band" id="ask">
-  <div class="wrap">
-    <h2>❓ Ask a roofer</h2>
-    <p>Leak, flashing, flat roof, a contractor&rsquo;s estimate that doesn&rsquo;t sound right &mdash; ask it here.</p>
-    <form id="qf" class="form" novalidate>
-      <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-      <div class="field"><label for="q-q">Your question</label><textarea id="q-q" name="question" maxlength="2000" required></textarea></div>
-      <div class="field"><label for="q-e">Your email (optional, if you want an answer back)</label><input type="email" id="q-e" name="email" maxlength="120" autocomplete="email"></div>
-      <label class="check"><input type="checkbox" id="q-pub"><span>It&rsquo;s fine to publish my question without my name so others can learn from it.</span></label>
-      <button class="submit" type="submit">Ask &rarr;</button>
-      <p class="formnote" id="qnote" role="status" aria-live="polite"></p>
-    </form>
-    <div id="alist" style="margin-top:26px" hidden><h3 style="font-size:20px;margin:0 0 10px">Answered questions</h3></div>
-    <p class="sayline" style="margin-top:14px">Published answers say who wrote them. General information, not a substitute for looking at your roof.</p>
-  </div>
-</section>
-<script>
-(function(){var API='https://leaddesk.realroofers.workers.dev';
- function wire(fid,nid,path,build,ok){var f=document.getElementById(fid),m=document.getElementById(nid);if(!f)return;
-  f.addEventListener('submit',function(e){e.preventDefault();var d=build(f);if(typeof d==='string'){m.textContent=d;m.className='formnote bad';return}
-   var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';m.className='formnote ok';
-   fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()})
-    .then(function(j){if(j.ok){f.reset();m.textContent=ok;m.className='formnote ok'}else{m.textContent=j.error||'Did not send. Please text me instead.';m.className='formnote bad'}})
-    .catch(function(){m.textContent='Did not send. Please text me instead.';m.className='formnote bad'}).finally(function(){b.disabled=false})})}
- wire('af','anote','/apply',function(f){if(!f.name.value.trim())return'Please give your name.';if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value))return'Please give a valid email.';if(f.why.value.trim().length<20)return'Please tell us why, in a few sentences.';
-   var d={};new FormData(f).forEach(function(v,k){d[k]=v});return d},'Thank you. Your application is in, and Mark reads every one.');
- wire('qf','qnote','/ask',function(f){if(f.question.value.trim().length<10)return'Please type your question.';
-   return{site:'realroofers.com',website:f.website.value,question:f.question.value,email:f.email.value,publish_ok:document.getElementById('q-pub').checked?'yes':'no'}},'Thank you, your question is in.');
- fetch(API+'/answers?site=realroofers.com').then(function(r){return r.json()}).then(function(j){if(!j.ok||!j.answers.length)return;var L=document.getElementById('alist'),e=function(s){var x=document.createElement('div');x.textContent=s||'';return x.innerHTML};
-  L.innerHTML+=j.answers.map(function(a){return'<div class="rev"><p><b>'+e(a.question)+'</b></p><p>'+e(a.answer)+'</p><cite>'+e(a.answered_by?'Answered by '+a.answered_by:'')+'</cite></div>'}).join('');L.hidden=false;
-  var s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify({"@context":"https://schema.org","@type":"QAPage","mainEntity":j.answers.map(function(a){return{"@type":"Question","name":a.question,"acceptedAnswer":{"@type":"Answer","text":a.answer}}})});document.head.appendChild(s)}).catch(function(){});
-})();
-</script>
-
-<section class="path">
-  <div class="wrap">
-    <figure class="path-fig">
-      <svg viewBox="0 0 820 300" role="img" aria-label="Cross-section drawing of a roof over a building.">
-        <path d="M70 232 L410 76 L750 232" fill="none" stroke="#7E8D96" stroke-width="2.5"/>
-        <line x1="70" y1="232" x2="750" y2="232" stroke="#7E8D96" stroke-width="2.5"/>
-        <path d="M300 132 L360 232" fill="none" stroke="#3C4A52" stroke-width="1.5" stroke-dasharray="4 5"/>
-        <rect x="500" y="112" width="52" height="72" fill="none" stroke="#7E8D96" stroke-width="2.5"/>
-        <line x1="612" y1="196" x2="612" y2="168" stroke="#7E8D96" stroke-width="2.5"/>
-        <circle cx="612" cy="164" r="5" fill="none" stroke="#7E8D96" stroke-width="2.5"/>
-        <line x1="120" y1="266" x2="700" y2="266" stroke="#3C4A52" stroke-width="1.5"/>
-      </svg>
-      <figcaption>I am not going to teach you how to fix the roof &mdash; that is my secret. But I will guarantee my work for a good period of time, usually 2 years. If it does not leak again for two years it probably will not leak again.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>Forensic roof repair</h2>
-    <p>I do not know anyone that works on the roof that wants to do a bad job, but I do know that people are often not trained and they gather bad habits. The roof that gets done in a day usually has zero quality control, and that is when you find the most problems. The industry has shifted to subcontractors and that also leads to poor quality.</p>
-    <p>I focus on seeking oxidation, improper installation, or missed application of material. On both commercial and residential buildings, leaks can be so much more than just the roof &mdash; could be siding, masonry, windows, gutters. Fortunately I have the experience to resolve the issue.</p>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <div class="split">
-      <div class="col yes">
-        <h3>What I do</h3>
-        <ul>
-          <li>Roof leaks &mdash; find them and repair them</li>
-          <li>Flashing, chimney and skylight leaks</li>
-          <li>Flat roof repair on small commercial buildings</li>
-          <li>Gutter cleaning</li>
-          <li>Training roofers: bidding, management and ethics</li>
-          <li>Project inspections</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band truckband">
-  <div class="wrap">
-    <img src="/truck.jpg" alt="Real Roofers truck &mdash; ROOF REPAIR, 732.995.3914" loading="lazy">
-    <p class="truckcap">The truck. If it is parked outside, I am on the roof.</p>
-  </div>
-</section>
-
-<section class="band since">
-  <div class="wrap">
-    <p class="year">1978</p>
-    <p class="year-note">First roof &middot; Still at it</p>
-    <p>I started in the roofing trade in 1978 in Crystal Lake, Illinois. I was taught by a type of person you don&rsquo;t see around here. They were Norwegians and very proud of their work ethic. I was lucky to learn from them, and have worked the same way ever since.</p>
-    <p>I have worked every part of the roofing industry since, from homes to missile sites and everything in between. Some of the roofs I put on in the eighties are still dry. That is not luck. It is what happens when the men you work with feel like they have purpose and pride. No rushing on the job and nothing but quality. Many schools, like Neptune High School and Monmouth Beach School, NJ Turnpike facilities, and about 3,000 more buildings.</p>
-    <p>I stand behind work I did forty years ago. I am slowing down now, mostly doing repairs and running a non-profit for teaching AMERICANS how to roof for the long term. That is a harder thing to say than it sounds, but I will keep doing it. I like being a roofer and I am just a roofer.</p>
-  </div>
-</section>
-
-
-
-
-
-<section class="band">
-  <div class="wrap">
-    <h2>Ask me for an estimate</h2>
-    <p style="margin-bottom:20px">Text or call me. Name, address, email &mdash; send a picture if you have one.</p>
-    <div class="reach">
-      <a class="text" href="sms:+17329953914">Text 732-995-3914</a>
-      <a class="ring" href="tel:+17329953914">Call 732-995-3914</a>
-      <a class="mail" href="mailto:realroofers@gmail.com?subject=Estimate%20request">realroofers@gmail.com</a>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2 id="reviews">⭐ What people say</h2>
-
-    <div id="revlist"></div>
-
-    <p style="margin:0 0 20px">If I have worked on your roof &mdash; last month or thirty years ago &mdash; write it here yourself. It goes straight onto the page. Good or bad, I put them all up.</p>
-    <div class="rform">
-      <div class="rf2">
-        <div class="rf">
-          <label for="r-name">Your name</label>
-          <input type="text" id="r-name" autocomplete="name">
-        </div>
-        <div class="rf">
-          <label for="r-town">Town</label>
-          <input type="text" id="r-town">
-        </div>
-      </div>
-      <div class="rf2">
-        <div class="rf">
-          <label for="r-job">What was the job</label>
-          <input type="text" id="r-job" placeholder="Chimney flashing">
-        </div>
-        <div class="rf">
-          <label for="r-when">When</label>
-          <input type="text" id="r-when" placeholder="2019">
-        </div>
-      </div>
-      <div class="rf">
-        <label for="r-body">Your review</label>
-        <textarea id="r-body"></textarea>
-      </div>
-      <div class="hp"><label>Website<input type="text" id="r-website" tabindex="-1" autocomplete="off"></label></div>
-      <button class="rsend" id="r-send" type="button">Post it</button>
-      <p class="rnote" id="r-note" role="status" aria-live="polite"></p>
-    </div>
-  </div>
-</section>
-
-
-
-<section class="name-band" id="forsale">
-  <div class="wrap">
-    <p class="eyebrow">The name is for sale</p>
-    <p class="domain">RealRoofers.com</p>
-    <h2>RealRoofers.com is valuable and I might sell it.</h2>
-    <p>To a supplier or a manufacturer &mdash; but you can always find me at either <a href="https://marknejmeh.com" style="color:#0B1A15">MarkNejmeh.com</a> or my telephone number, 732-995-3914.</p>
-    <p>I have held this name for years and worked under it. It is not a name I made up in a hurry &mdash; it is part of my creativity, and not adopted by enough roofers. I feel a real roofer is something different. You will have to read my upcoming book called <a href="https://realroofer.com" style="color:#0B1A15">REAL ROOFER</a> to find out. Two plain words that cannot be defined by most people, but some can.</p>
-    <p>Branding has great value when it is scaled, and RealRoofers can be scaled. I will have to see what a buyer does with it, but it is not going cheap.</p>
-    <p>What I would most like is for a supplier or a manufacturer to take it. Somebody with a national reach who can put the name in front of the whole trade instead of one county in New Jersey. It deserves that.</p>
-    <ul class="why">
-      <li>The plural, the .com, no hyphens, nothing to spell out over the phone</li>
-      <li>Says what the business is before anybody explains it</li>
-      <li>Works for a contractor, a supplier, a manufacturer, or a training outfit</li>
-      <li>It has been a real, working business, not a parked page</li>
-    </ul>
-    <p>If you want it, tell me what you would do with it. That part matters to me, and serious offers get a serious answer.</p>
-    <a class="offer" href="mailto:realroofers@gmail.com?subject=Offer%20on%20RealRoofers.com">Make an offer</a>
-    <p class="fineprint">
-      Sold through Escrow.com, buyer and seller protected, no exceptions.<br>
-      What transfers is the domain. Not the repair business, and not my phone number. RealRoofer.com is a separate name and a separate sale.<br>
-      However this name ends up, my customers can always find me at <a href="https://marknejmeh.com" style="color:#0B1A15">MarkNejmeh.com</a> &mdash; current phone number and address, permanently.
-    </p>
-  </div>
-</section>
-
-<section class="call">
-  <div class="wrap">
-    <h2>If you have a leak, call me</h2>
-    <a class="tel" href="tel:+17329953914">732-995-3914</a>
-    <p class="callmail"><a href="mailto:realroofers@gmail.com">realroofers@gmail.com</a></p>
-    <p>Ocean and Monmouth County, New Jersey. If it is raining right now, put a bucket under it and take a picture of where the water is coming in — that picture is genuinely useful to me.</p>
-    <p>And to be clear about the two things on this page: the name is for sale, the work is not. Whoever ends up owning RealRoofers.com, I am still the one who shows up when your ceiling is dripping &mdash; and you will always find my current number at <a class="mailto" href="https://marknejmeh.com">MarkNejmeh.com</a>.</p>
-    <p style="margin-top:14px"><a class="mailto" href="mailto:realroofers@gmail.com">realroofers@gmail.com</a></p>
-  </div>
-</section>
-
-<footer class="foot">
-  <div class="wrap">
-    Real Roofers · Ocean &amp; Monmouth County, NJ · <a href="tel:+17329953914">732-995-3914</a> &middot; <a href="mailto:realroofers@gmail.com">realroofers@gmail.com</a><br>
-    Roofing since 1978.<br>
-    NJ Lic. #13VH01806200<br>
-    Always reachable at <a href="https://marknejmeh.com">MarkNejmeh.com</a>
-  </div>
-</footer>
-
-
-
-<script>
-(function () {
-  var wrap = document.getElementById('revlist');
-  if (!wrap) return;
-  fetch('/api/reviews?site=realroofers')
-    .then(function (r) { return r.json(); })
-    .then(function (d) {
-      if (!d || !d.reviews || !d.reviews.length) return;
-      d.reviews.forEach(function (r) {
-        var box = document.createElement('div');
-        box.className = 'rev';
-
-        var q = document.createElement('p');
-        q.textContent = '\u201C' + r.body + '\u201D';
-        box.appendChild(q);
-
-        var c = document.createElement('cite');
-        var line = '\u2014 ' + r.name;
-        if (r.town) line += ', ' + r.town;
-        if (r.job) line += ' \u00B7 ' + r.job;
-        if (r.when_done) line += ' \u00B7 ' + r.when_done;
-        c.textContent = line;
-        box.appendChild(c);
-
-        if (r.reply) {
-          var rep = document.createElement('div');
-          rep.className = 'reply';
-          var rp = document.createElement('p');
-          rp.textContent = r.reply;
-          var rc = document.createElement('cite');
-          rc.textContent = '\u2014 Mark';
-          rep.appendChild(rp); rep.appendChild(rc);
-          box.appendChild(rep);
-        }
-        wrap.appendChild(box);
-      });
-    })
-    .catch(function () {});
-
-  var btn = document.getElementById('r-send');
-  if (btn) btn.addEventListener('click', function () {
-    var v = function (id) { var e = document.getElementById(id); return e ? e.value : ''; };
-    var n = document.getElementById('r-note');
-    var say = function (m, ok) { n.textContent = m; n.className = 'rnote ' + (ok ? 'ok' : 'bad'); };
-    btn.disabled = true; say('Posting\u2026', true);
-    fetch('/api/review', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({
-        site: 'realroofers', name: v('r-name'), town: v('r-town'), job: v('r-job'),
-        when_done: v('r-when'), body: v('r-body'), website: v('r-website')
-      })
-    })
-    .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
-    .then(function (d) {
-      if (d && d.ok) { say('Thank you. It is up.', true); setTimeout(function(){ location.reload(); }, 1200); }
-      else { say((d && d.error) || 'Did not post. Please text me instead.', false); btn.disabled = false; }
-    })
-    .catch(function () { say('Did not post. Please text me instead.', false); btn.disabled = false; });
-  });
-})();
-</script>
+<footer class="foot"><div class="wrap">
+  Real Roofers · Mark Nejmeh · <a href="tel:+17329953914">732-995-3914</a> · <a href="mailto:realroofers@gmail.com">realroofers@gmail.com</a><br>
+  <a href="/services">Services</a> · <a href="/blog/">Blog</a> · <a href="/about">About</a> · <a href="/badge">Training and the Real Roofer badge</a> · <a href="/privacy">Privacy</a><br>
+  Rebuilt November 2026 from the realroofers.com archive, 2012 to 2025.
+</div></footer>
+<script src="/pulse.js" data-mode="dot" data-colour="#f2852c" defer></script>
 </body>
 </html>
